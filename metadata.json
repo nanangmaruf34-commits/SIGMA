@@ -1,0 +1,6 @@
+{
+  "name": "SIGMA",
+  "description": "Aplikasi Android resmi untuk membuka halaman SIGMA dari Educraft secara langsung, cepat, dan nyaman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
